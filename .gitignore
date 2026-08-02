@@ -1,0 +1,45 @@
+# Maven
+target/
+
+# Maven Wrapper
+.mvn/
+
+# Logs
+*.log
+
+# JVM
+hs_err_pid*
+replay_pid*
+
+# IDE
+.idea/
+*.iml
+
+.vscode/
+.settings/
+.project
+.classpath
+
+# Eclipse
+bin/
+
+# NetBeans
+nbproject/private/
+build/
+dist/
+nbbuild/
+
+# IntelliJ
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.swp
